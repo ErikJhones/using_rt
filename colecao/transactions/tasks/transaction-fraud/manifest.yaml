@@ -1,0 +1,11 @@
+name: transaction-fraud
+kind: external
+task_type: binary_classification
+entity_table: transactions
+entity_col: transaction_id
+time_col: timestamp
+target_col: is_fraud
+remove_columns:
+- - transactions
+  - is_fraud
+manifest_version: 1

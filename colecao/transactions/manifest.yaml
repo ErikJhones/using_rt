@@ -1,0 +1,24 @@
+name: transactions
+manifest_version: 1
+val_timestamp: '2010-03-07'
+test_timestamp: '2016-07-12'
+tables:
+  users:
+    pkey: user_id
+    time_col: null
+    fkeys: {}
+  cards:
+    pkey: card_id
+    time_col: null
+    fkeys:
+      user_id: users
+  merchants:
+    pkey: merchant_id
+    time_col: null
+    fkeys: {}
+  transactions:
+    pkey: transaction_id
+    time_col: timestamp
+    fkeys:
+      card_id: cards
+      merchant_id: merchants
